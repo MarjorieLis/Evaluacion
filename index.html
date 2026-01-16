@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard UIDE</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>📊 Información del Campus</h1>
+  </header>
+
+  <div class="container">
+    <!-- Filtros -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="hoy">Hoy</button>
+      <button class="filter-btn" data-filter="semana">Esta semana</button>
+    </div>
+
+    <!-- Widgets -->
+    <div class="widget-container">
+      <div class="widget" data-id="kpi1">
+        <div class="widget-header">📈 KPI 1: Tráfico peatonal</div>
+        <div class="widget-content">Cargando datos...</div>
+      </div>
+
+      <div class="widget" data-id="kpi2" style="margin-top: 600px;">
+        <div class="widget-header">📍 KPI 2: Zonas críticas</div>
+        <div class="widget-content">Cargando mapa...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast container -->
+  <div id="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
